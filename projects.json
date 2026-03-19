@@ -1,0 +1,25 @@
+{
+  "projects": [
+    {
+      "title": "Todo CLI",
+      "description": "A small command-line todo list application in Python.",
+      "link": "https://github.com/example/todo-cli",
+      "tags": ["python", "cli", "productivity"],
+      "image": "https://via.placeholder.com/240x120.png?text=Todo+CLI"
+    },
+    {
+      "title": "Data Viz Demo",
+      "description": "Interactive charts built with Plotly and Flask.",
+      "link": "https://github.com/example/data-viz",
+      "tags": ["flask", "plotly", "data"],
+      "image": "https://via.placeholder.com/240x120.png?text=Data+Viz"
+    },
+    {
+      "title": "Game Prototype",
+      "description": "A small Pygame prototype exploring platformer mechanics.",
+      "link": "https://github.com/example/game-proto",
+      "tags": ["pygame", "game-dev"],
+      "image": "https://via.placeholder.com/240x120.png?text=Game+Proto"
+    }
+  ]
+}
